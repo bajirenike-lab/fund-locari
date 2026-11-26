@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: fund-locari
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CAMPAIGN_TARGET_NAIRA
+        value: "20000000"
+      - key: PUBLIC_URL
+        value: https://fund.locari.africa
+      - key: PAYSTACK_PUBLIC_KEY
+        sync: false
+      - key: PAYSTACK_SECRET_KEY
+        sync: false
+      - key: DIRECT_BANK_NAME
+        value: To be configured (Locari Digital Services)
+      - key: DIRECT_BANK_ACCOUNT_NAME
+        value: Locari Digital Services
+      - key: DIRECT_BANK_ACCOUNT_NUMBER
+        sync: false
+      - key: FOUNDER_EMAIL
+        value: support@locari.africa
