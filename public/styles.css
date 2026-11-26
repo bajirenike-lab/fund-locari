@@ -362,8 +362,8 @@ code {
 
 .hero-title {
   margin: 0 0 14px;
-  font-size: clamp(2rem, 8.2vw, 3.5rem);
-  line-height: 1.06;
+  font-size: clamp(1.85rem, 6.2vw, 2.95rem);
+  line-height: 1.08;
   font-weight: 800;
   color: var(--ink);
   text-wrap: balance;
