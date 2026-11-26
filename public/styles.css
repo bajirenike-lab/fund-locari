@@ -362,15 +362,15 @@ code {
 
 .hero-title {
   margin: 0 0 14px;
-  font-size: clamp(2rem, 8.2vw, 3.65rem);
-  line-height: 1.03;
+  font-size: clamp(2rem, 8.2vw, 3.5rem);
+  line-height: 1.06;
   font-weight: 800;
   color: var(--ink);
+  text-wrap: balance;
 }
 
 .hero-title span {
-  display: block;
-  margin-top: 4px;
+  display: inline;
 }
 
 .hero-lead {
